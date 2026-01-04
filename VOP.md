@@ -1,0 +1,1 @@
+Video Optical Printer.  The whole system. It is a mad hybrid of an Animation Stand, An Optical Printer, A Scanimate, and ILM's Volume tech. 
