@@ -1,1 +1,5 @@
-A sidebar page. 
+[[Home]]
+
+[[Vocabulary and Terminology]]
+
+[[_Sidebar]]
