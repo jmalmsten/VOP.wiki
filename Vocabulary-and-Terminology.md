@@ -6,7 +6,7 @@ When possible. I should give each their own wiki page.
 - [[Frame]]
 - [[MultiDimensional Smear (MDS)]]
 - [[Smear]]
-- Simple Superman Smear (SSS) - Look up the intro title sequence to Superman (1978). In essence. It's like a motion blur that is not restrained by its framerate. So the smear can extend long outside the movement that a regular motion picture camera can create. It however cannot change that path during the run. For that, you need MDS. 
+- [[Simple Superman Smear (SSS)]] - 
 - Time-Slice - When the VOP is drawing the image to the Monitor. It does so in individual Time-Slices. During long exposure, the camera will see all those slices and build its exposure with them. making a smear
 - X-Sheet - This is a spreadsheet detailing what each property should be doing and how to interpolate between them. When loaded into the VOP. It will generate the frame by frame entries for you. You theoretically COULD fill all the fields with all the frames rows. But I probably wouldn't, if I did the interpolator correctly. If the name reminds you of what is used in normal animation. It's because that is what it's designed like. 
     -  subX-Sheet - This is X-Sheet that in a MultiDimensional Smear (MDS) describes what the image should be doing during a frame. Not used with SSS runs. 
