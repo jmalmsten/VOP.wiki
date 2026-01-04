@@ -1,1 +1,1 @@
-Welcome to the wiki.
+This is a mode of the VOP that is used as an animation desk. You load in the X-Sheet as usual. But instead of the camera running on full auto it will go semi-auto. This is so you can arrange things between the camera and projection monitor. Then you trigger the camera and it advances to the next frame in the Ex-Sheet. 
