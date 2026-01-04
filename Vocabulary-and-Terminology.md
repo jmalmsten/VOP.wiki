@@ -8,6 +8,6 @@ When possible. I should give each their own wiki page.
 - [[Smear]]
 - [[Simple Superman Smear (SSS)]] - 
 - [[TimeSlice]]
-- [[XSheet]] - 
-    -  subX-Sheet - This is X-Sheet that in a MultiDimensional Smear (MDS) describes what the image should be doing during a frame. Not used with SSS runs. 
-- [[VOP]] - 
+- [[XSheet]]
+    -  [[subXSheet]]
+- [[VOP]]
