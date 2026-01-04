@@ -1,0 +1,1 @@
+A term to describe the resulting image after it's been exposed to the camera during movement. 
