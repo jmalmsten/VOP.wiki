@@ -2,7 +2,7 @@ Here's a rundown of terminology that I'll use throughout this project, both in c
 
 When possible. I should give each their own wiki page. 
 
-- Animation Desk Mode (ADM) - This is a mode of the VOP that 
+- [[Animation Desk Mode (ADM)]] - 
 - Frame - This is the image being worked with at each moment. 
 - MultiDimensional Smear (MDS) - When doing a multidimensional smear. You can create more varied motion. Since you can here describe in detail the movement of what each frame should be doing, we are free to make a smear for example vertical. But move that smear horizontally between the frames. 
 - Smear - A term to describe the resulting image after it's been exposed to the camera during movement. 
