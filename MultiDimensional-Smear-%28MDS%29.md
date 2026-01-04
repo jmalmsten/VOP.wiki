@@ -1,1 +1,1 @@
-Welcome to the wiki.
+When doing a multidimensional smear. You can create more varied motion. Since you can here describe in detail the movement of what each frame should be doing, we are free to make a smear for example vertical. But move that smear horizontally between the frames. 
