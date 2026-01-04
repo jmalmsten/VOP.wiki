@@ -1,1 +1,1 @@
-Welcome to the wiki.
+This is the image being worked with at each moment. 
