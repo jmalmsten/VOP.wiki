@@ -6,7 +6,7 @@ When possible. I should give each their own wiki page.
 - [[Frame]]
 - [[MultiDimensional Smear (MDS)]]
 - [[Smear]]
-- [[Simple Superman Smear (SSS)]] - 
+- [[Simple Smear System (SSS)]] - 
 - [[TimeSlice]]
 - [[XSheet]]
     -  [[subXSheet]]
