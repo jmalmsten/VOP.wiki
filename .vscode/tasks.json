@@ -1,0 +1,11 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Push Wiki to Codeberg",
+            "type": "shell",
+            "command": "git add . && git commit -m 'Wiki update' && git push origin HEAD",
+            "problemMatcher": []
+        }
+    ]
+}
