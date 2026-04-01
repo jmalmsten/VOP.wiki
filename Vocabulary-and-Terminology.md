@@ -9,5 +9,4 @@ When possible. I should give each their own wiki page.
 - [[Simple Smear System (SSS)]] - 
 - [[TimeSlice]]
 - [[XSheet]]
-    -  [[subXSheet]]
 - [[VOP]]
