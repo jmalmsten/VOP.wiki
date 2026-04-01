@@ -130,5 +130,105 @@ When we are using the **PROJ PROBE** and **CAM VIEW**. The VOP uses the inputs o
  But I want a little more action here. Make it spin a bit. 
 
  ### 12. Make it spin a bit
- In the second keyframe's **ROT (P,Y,R)**. Set the last bit to 0.5 so that when it reaches this second keyframe. It has spun upside down. Then hit the **CAM VIEW** again. And you should see the smear rotate slightly. 
+ In the second keyframe's **ROT (P,R,Y)**. Set the last bit to 0.5 so that when it reaches this second keyframe. It has spun upside down. Then hit the **CAM VIEW** again. And you should see the smear rotate slightly. 
  ![Screenshot with slightly rotated smear and the keyframes](graphics/BasicSSSsmear/sss009.jpg)
+
+### 13. Add the third keyframe
+Do the third keyframe now. 
+
+- **FR** - put in 96. That's 4 seconds into the keyframe. 
+- **POS (X,Y,Z)** - move the artwork a bit closer. Put in 0.0,0.0,-1.5
+- **ROT (P,R,Y)** - Rotate it further so it's the right side up. 
+- **CG** - Let's make it white by this point. It'll help later on to make it extra bright.
+
+Move the probe to frame 96. Hit the **CAM VIEW** again. See that now the preview shows the logo slightly smeared, rotating and in stark black and white again. 
+
+![updated screenshot showing what was described above](graphics/BasicSSSsmear/sss010.jpg)
+
+### 14. Add the fourth keyframe
+We are on a roll here. We will be adding in the fourth keyframe and do these edits to this new keyframe. 
+
+- **FR** set it to 120. One second after the last keyframe. 5 second total runtime now for those keeping count.
+- **EXP** set it to 8.0 for 8 second exposure to make it even brighter.
+- **SD** set it 0.0. We are done with the smear here. 
+
+No real need to watch this one. We'll go ahead and do the last keyframe. 
+
+### 15. Fifth keyframe
+Same deal here. Add the keyframe and fill in the things that need to change. We'll do a 5 second fadeout back through blue.
+
+- **FR** - set it to 240.
+- **CG** - set it back to blue.
+- **EXP** - set it to 0 so it goes black.
+
+- **Frame** - set it to 220 and see that the artwork now is very dark blue. Almost black.
+
+Here's what you should be seeing on the screen
+
+![Last CAM VIEW before executing](graphics/BasicSSSsmear/sss011.jpg)
+
+### 16. Nuke the mag.
+Just in case something is already in the **CAM MAG**. We can just hit the button at the top right called **NUKE MAG**. Please do NOT touch the **NUKE JOB** Button, if you do. All of the data we've put in gets removed. And as the warning popup says. It's not reversable. 
+
+But if this is your first time running the VOP Go ahead and nuke the cam mag. For the first exposure. You want it to be empty.
+
+### 17. DO THE FIRST EXPOSURE!
+GO ahead now and do the first exposure now. Find the big green button named **EXECUTE SEQUENCE**
+
+Hit it. 
+
+Now just sit back and enjoy the show.
+
+On the GUI nothing really changes. Except that the status bar comes to life. The line shows the jobs completion. And you also see an estimated total file size and ETA time. And yes. You are reading that right. Our simple 10 second final runtime project's first exposure will take at least 30 minutes. 
+
+![Status bar](graphics/BasicSSSsmear/sss012.jpg)
+
+This workflow is slow and tedius. And it's part of why I'm loving it.
+
+While we are waiting for that first set of exposures to be done. We can have a look at the monitor. You will see the loop that the VOP runs for each frame. 
+
+1. **.5 seconds of black** - This is to make sure that even if there's a few milliseconds of drift somehow in the sync between the Pi and the camera and the monitor. The camera will catch the whole smear movement.
+2. **x seconds of smear exposure** - This is the number you set as EXP in the Exposure Sheet. 
+3. **.5 seconds of black** - Like in point 1. This is just for some error margins in syncing.
+
+And you can also look into the folder of the Pi where you have the VOP installed and look at the files as they populate the CamMag. It's good both for curiosity. But also to check that things are running smoothly.
+
+![seeing the files as they are generated](graphics/BasicSSSsmear/sss013.jpg)
+
+And you can also follow the progress in the terminal window you used to fire up the VOP in the first place
+
+![Seeing the terminal](graphics/BasicSSSsmear/sss014.jpg)
+
+And as you follow the flashing on the HDMI monitor. You'll see how it flashes the artwork faster and slower when it goes through the sequence. Always with white light. But remember. The color gets added in post in this case. By the very end. the flashes are extremely short. 
+
+### 18. Look at the results!
+When it's all done. We can finally look at the smear in motion.
+
+The status bar will get a link called **VIEW WORKPRINT**. Click it to get access to the workprint of the latest exposure. It is a quickly produced mp4 file that is only for preview purposes so we know if we can proceed to the next exposure. 
+
+I'm not sure about you. But I am certainly happy with the result. 
+
+### 19. Prepare the second exposure
+We'll do the second exposure shortly. We'll just have to adjust a few inputs on the exposure sheet. 
+
+These are: 
+
+- **CG** We'll make all of them white.
+- **SD** Make these 0.5 to simulate a standard half moon 180 degree shutter wheel motion blur. The smear will be minimal per frame. Keeping the beautiful logo in reasonable clarity. 
+
+### 20. Have a peak.
+Go to **Frame** probe point at 46. Do a **CAM VIEW** preview. It'll be very uneventful. But we just want to check to see that it is. Notice however that as we only peak at this before the **LIME** system. We don't see the blue smear. Apply your own imagination to previsualize what the combination of the exposures will be.
+
+![Checking the settings before second exposure](graphics/BasicSSSsmear/sss015.jpg)
+
+## 21. Do the second exposure. 
+I'm pretty sure this is all we have to adjust. So we'll run through the second exposure. This is a destructive process. So if we arent happy. We'll have to start all over again. Hit the big green **EXECUTE SEQUENCE**
+
+## 22. Follow the progress
+Like with step 18. You can look at the things it's doing. Looking at the files. You won't see the artwork get into view until about the frame 16. 
+
+## 23. Look at the workprint
+
+When things are all done. You can use the **VIEW WORKPRINT** again. 
+
+Fun tip: All the workprints are saved in the workprints folder. So you can return and compare each workprint. 
