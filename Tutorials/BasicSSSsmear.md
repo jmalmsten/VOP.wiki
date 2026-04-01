@@ -98,4 +98,37 @@ Put in a new keyframe by clicking the **+ ADD SSS KEYFRAME**. And notice that th
 Go ahead and fill in the new numbers. 
 
 - **FR** - We'll set the second keyframe two seconds into the future. So with our 24 fps project, that's 48. So enter that in **FR**. 
-- **POS (X,Y,Z)** - move it up to the center of view by making the Y 0. And move it a bit closer to the screen. Use -3. So the POS becomes 0,0,-3. Hit the 
+- **POS (X,Y,Z)** - move it up to the center of view by making the Y 0. And move it a bit closer to the screen. Use -3. So the POS becomes 0,0,-3. Hit the **PROJ PROBE** to check the result. 
+
+![Screenshot of the GUI not really showing a difference on the preview monitor](graphics/BasicSSSsmear/sss006.jpg)
+
+Now. If you followed the instructions here slavily. You probably saw that nothing showed up. That's because I neglected to talk about the **Frame** and **Sub (0-1.0)** system. 
+
+### 10. The Frame and Sub(0-1.0) system
+When we are using the **PROJ PROBE** and **CAM VIEW**. The VOP uses the inputs of the **Frame** and **Sub (0-1.0)** to know what it is you want it to show. In video editing terms. These two are your preview playhead. We have been looking on frame 1. And when we made the new keyframe, we haven't actually moved the preview playhead. So go ahead and do that. 
+
+ - **Frame** - as it suggests, sets the frame of the probe. Set it to 48 so we can see where we are expecting.
+ - **Sub (0-1.0)** - This shows where we are going to have the artwork on a specific point of the smear. Put it at 1.0. This is to set it to the end of the smear.
+
+ If we now press **PROJ PROBE, we should see the artwork in the middle of the preview monitor. 
+
+![Showing the logo back on screen](graphics/BasicSSSsmear/sss007.jpg)
+
+ Go ahead and try using the Sub (0-1.0) to see the artwork on several parts of the smear. 0 is the start of the smear, 1.0 is the end. And in between you can look at any part. 
+
+ ### 11. The magic CAM VIEW
+ This is the point where we can look at the VOP doing a smear. Because the VOP has enough data to know where to move things. Press the **CAM VIEW** button. And look at the HDMI monitor doing its thing. 
+
+ What you should see is the logo flying towards the camera in stark black and white. 
+
+ But we wanted it blue? 
+
+ Well, look at the preview monitor. The VOP takes the smeared image that was exposed on the camera. THEN it applies the camera gel. So on the preview monitor you'll see the tinted image. This is what will be pushed to the **LIME** system in a real execution.
+
+ ![Our first glimpse of a smear](graphics/BasicSSSsmear/sss008.jpg)
+
+ But I want a little more action here. Make it spin a bit. 
+
+ ### 12. Make it spin a bit
+ In the second keyframe's **ROT (P,Y,R)**. Set the last bit to 0.5 so that when it reaches this second keyframe. It has spun upside down. Then hit the **CAM VIEW** again. And you should see the smear rotate slightly. 
+ ![Screenshot with slightly rotated smear and the keyframes](graphics/BasicSSSsmear/sss009.jpg)
