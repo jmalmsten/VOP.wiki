@@ -1,3 +1,6 @@
+# Runtime Estimation table
+
+
 | Hrs | Min | sec | frames  | compressed TIFF | uncompressed TIFF |            |
 | --- | --- | --- | ------- | --------------- | ----------------- | ---------- |
 |     |     |     | 1       | 62              | 74                |            |
