@@ -3,7 +3,7 @@ Here's a list of tutorials for how to use the VOP. They all assume that you have
 
 ## Tutorials
 ### SSS
-- Basic SSS explanation
+- [Basic SSS explanation](Simple-Smear-System-%28SSS%29)
 - [Basic SSS smear](Tutorials/BasicSSSsmear)
 - Some known tricks to try
 ### MDS
