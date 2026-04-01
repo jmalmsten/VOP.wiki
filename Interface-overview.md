@@ -62,6 +62,7 @@ Here's the main work area. Taking it clockwise.
         - **Comp** - The images produced with the VOP are saved as TIFF files. With this control, you can control if you want it to be fully uncompressed, or if you want a lossless ZIP compression to get the file size a bit down.
         - **Mode** - This is where you select wether the smears should be simple SSS smears that act like overpowered motion blur. Or if you want the added complexity of the MDS system.
         - **Mono** - This checkbox enables a special mode of the VOP that takes out any color that is in the source artworks. Renders the smears in monochrome. The camera uses that for exposure and either just pass it off to the LIME system like that (getting rid of any whitebalance or other unwanted color issues). Or if you use a camera gel (CG) It first multiplies the CG color onto the image before going to the LIME system. 
+## EXPOSURE SHEET
 On the bottom left, you have the Exposure Sheet. Any person trained for classical animation should understand the main idea here. Each row has a keyframe. Each column has a value that describes what the artwork should be doing. 
 
 The Exposure Sheet has two modes, both with amost the same main inputs. The modes are switched with the MDS/SSS mode switch on the bottom right of the GUI. 
