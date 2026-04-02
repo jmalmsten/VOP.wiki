@@ -2,7 +2,7 @@
 
 [Vocabulary and Terminology](Vocabulary-and-Terminology.md)
 
-[Tutorials](Tutorials)
+[Tutorials](Tutorials_main)
 
 [_Sidebar](_Sidebar.md)
 
