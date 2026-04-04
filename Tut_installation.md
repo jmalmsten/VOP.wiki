@@ -19,10 +19,25 @@ Firstly. The Pi needs some underlying system libraries to handle video encoding,
 
 ```
 sudo apt update
-sudo apt install -y python3-pip python3-venv ffmpeg libsdl2-2.0-0 libsdl2-image-2.0-0 libgl1-mesa-dri libegl1-mesa libgles2-mesa
+sudo apt install -y git python3-pip python3-venv python3-dev ffmpeg \
+libsdl2-2.0-0 libsdl2-image-2.0-0 libsdl2-dev libsdl2-image-dev \
+libgl1-mesa-dri libegl1 libgles2 libx11-dev rpicam-apps
 ```
 
-if for some reason your PiOS Lite doesn't have ```rpicam-still``` installed. Please install that as well.
+Why these packages?
+- **git** - Used to clone the VOP repository directly from Codeberg.
+- **python3-pip** - The package installer required to fetch the Python dependencies later.
+- **python3-venv** - Provides the module to create isolated Python environments, which is strictly enforced by modern Debian.
+- **ffmpeg** - Handles backend video encoding, decoding, and media processing.
+- **libsdl2-2.0-0** - The core Simple DirectMedia Layer library. This allows Pygame to draw directly to the hardware framebuffer via KMS/DRM without an x11 or Wayland desktop.
+- **libsdl2-image-2.0-0** - An extension for SDL2 required to load various image formats.
+- **libgl-mesa-dri** - Provides the Direct Rendering Infrastructure (DRI) drivers for hardware accelerated OpenGL.
+- **libegl1** - The EGL interface. This acts as the bridge between OpenGL ES and the underlying hardware display system.
+- **libgles2** - Provides the OpenGL ES 2.0 API, which is essential for Modern GL to execute the hardware -accelerated projection mapping on embedded GPUs.
+- **rpicam-apps** - Contains the rpicam-still binary required by the engine to capture raw sensor data from the Pi Camera
+- **python3-dev** - Provides the C header files required to compile Python packages from source
+- **libx11-dev** - Provides the X11 Window System headers required by the glcontext compiler, even though this will be running headless.
+
 
 ## Part 2 - Download the VOP
 - Move to the folder where you want to install the VOP.
@@ -51,14 +66,16 @@ Now that the virtual environment is active, install the Python packages required
 **Crucial note:** We use ```opencv-python-headless``` instead of standard ```opencv-python```. The standard version will try to install desktop UI libraries (like Qt and X11) which will fail and bloat a Lite OS.
 
 ```
-pip install Flask pygame moderngl numpy opencv-python-headless rawpy pyrr
+# Install requirements. Note the --no-binary flag for pygame.
+pip install Flask moderngl numpy opencv-python-headless rawpy pyrr
+pip install pygame --no-binary pygame
 ```
 
 Why these packages?
 
 - **Flask** - This runs the backend server and web UI ( ```vop.py```)
 - **pygame** - This handles the direct-to-screen framebuffer display via KMSDRM (```engine.py```).
-- **moderngl** - This powers the hardware-accellerated dual-world projection mapping
+- **moderngl** - This powers the hardware-accelerated dual-world projection mapping
 - **numpy** - This handles the heavy math for colorspace conversions and 4-channel image buffers.
 - **opencv-python-headless** Processes the image saving, flipping, and latent TIFF stacking.
 - **rawpy** - Parses and debayers the raw ```.dng``` sensor data.
@@ -79,13 +96,14 @@ sudo usermod -a -G video,render $USER
 get back into the ```VOP```folder, activate the environment, and start the engine.
 
 ```
-cd VOP
+cd ~/VOP
 source venv/bin/activate
-```
 python3 vop.py
+```
+
 
 ## Part 7 Accessing the Web UI
-Find your Raspberry Pi's local network IP adress:
+Find your Raspberry Pi's local network IP address:
 ```
 hostname -I
 ```
@@ -97,6 +115,6 @@ http://<YOUR_PI_IP_ADDRESS>:5000
 ```
 If all now went as it should. You should be greeted by the interface of the VOP. And you are now free to make a job for the VOP and run it. 
 
-Go back to the [Tutorials] page for more info on how to actually run it.
+Go back to the [Tutorials](Tutorials_main) page for more info on how to actually run it.
 
 ![Screenshot showing the VOP v0.6.0](graphics/VOPv0_6_0_overview.png)
