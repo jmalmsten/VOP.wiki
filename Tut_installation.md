@@ -40,11 +40,12 @@ Why these packages?
 
 
 ## Part 2 - Download the VOP
-- Move to the folder where you want to install the VOP.
+- Move to the folder where you want to install the VOP. and claim ownership over it.
 
 - Clone the repository from Codeberg and move into the newly created directory.
 
 ```
+sudo chown -R $USER:$USER /home/$USER
 git clone https://codeberg.org/jmalmsten-com/VOP.git
 cd VOP
 ```
@@ -89,7 +90,7 @@ Add your user to the ```video``` and ```render``` groups:
 ```
 sudo usermod -a -G video,render $USER
 ```
-(You need to log out and in or reboot for these permissions to take effect).
+<span style="color:red">**(You need to log out and in or reboot for these permissions to take effect).**</span>
 
 ## Part 6 Running the Engine
 

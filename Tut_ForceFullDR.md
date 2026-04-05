@@ -21,7 +21,7 @@ sudo nano /etc/systemd/system/vop-rgb-fix.service
 ```
 
 ## Part 3 - Add the service configuration
-Paste the following text into the editor. *(Note: Replace ```<YOUR_USERNAME>``` with your actual Pi username)*:
+Paste the following text into the editor. <span style="color:red"> **(Note: Replace ```<YOUR_USERNAME>``` with your actual Pi username):** </span>
 
 ```
 [Unit]
@@ -45,5 +45,5 @@ Tell ```systemd``` to reload its configuration and enable your new service to ru
 sudo systemctl daemon-reload
 sudo systemctl enable vop-rgb-fix.service
 sudo systemctl start vop-rgb-fix.service
-
+```
 Once this is enabled. Your deep blacks should be permanently restored on the monitor upon every startup.
