@@ -1,4 +1,4 @@
-This tutorial is written for VOP v0.6.0
+This tutorial is written for VOP v0.6.1
 
 # Prerequisites
 This tutorial is made to help getting the VOP up and running on a fresh setup. It does however make some assumptions on the hardware and software that you are using. 
