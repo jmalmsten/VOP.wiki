@@ -20,7 +20,7 @@ Firstly. The Pi needs some underlying system libraries to handle video encoding,
 ```
 sudo apt update
 sudo apt install -y git python3-pip python3-venv python3-dev ffmpeg \
-libsdl2-2.0-0 libsdl2-image-2.0-0 libsdl2-dev libsdl2-image-dev \
+libsdl2-2.0-0 libsdl2-image-2.0-0 libsdl2-dev libsdl2-image-dev libsdl2-ttf-dev libfreetype6-dev \
 libgl1-mesa-dri libegl1 libgles2 libx11-dev rpicam-apps
 ```
 
@@ -31,6 +31,8 @@ Why these packages?
 - **ffmpeg** - Handles backend video encoding, decoding, and media processing.
 - **libsdl2-2.0-0** - The core Simple DirectMedia Layer library. This allows Pygame to draw directly to the hardware framebuffer via KMS/DRM without an x11 or Wayland desktop.
 - **libsdl2-image-2.0-0** - An extension for SDL2 required to load various image formats.
+- **libsdl2-image-dev** - provides the decoding backends required to handle PNGs with alpha channels (transparency).
+- **libsdl2-ttf-dev** & **libfreetype6-dev** - Provides the C-headers required for Pygame to compile its ```pygame.font``` typography rendering module.
 - **libgl-mesa-dri** - Provides the Direct Rendering Infrastructure (DRI) drivers for hardware accelerated OpenGL.
 - **libegl1** - The EGL interface. This acts as the bridge between OpenGL ES and the underlying hardware display system.
 - **libgles2** - Provides the OpenGL ES 2.0 API, which is essential for Modern GL to execute the hardware -accelerated projection mapping on embedded GPUs.
@@ -69,7 +71,7 @@ Now that the virtual environment is active, install the Python packages required
 ```
 # Install requirements. Note the --no-binary flag for pygame.
 pip install Flask moderngl numpy opencv-python-headless rawpy pyrr
-pip install pygame --no-binary pygame
+pip install pygame --no-binary pygame --force-reinstall --no-cache-dir
 ```
 
 Why these packages?
@@ -81,6 +83,10 @@ Why these packages?
 - **opencv-python-headless** Processes the image saving, flipping, and latent TIFF stacking.
 - **rawpy** - Parses and debayers the raw ```.dng``` sensor data.
 - **pyrr** - Handles the 3D Matrix math (```Matrix44```) for the virtual camera frustum and aspect ratio scaling.
+
+```--no-binary pygame```: Forces the local C-compiler to build the package, ignoring pre-compiled generic wheels that lack KMSDRM support.
+
+```--force-reinstall``` **&** ```--no-cache-dir```: Ensures pip does not attempt to use a cached, partially built wheel from a previous failed installation attempt.
 
 ## Part 5 - User Permissions
 Since the VOP runs on PiOS Lite without a desktop environment, ```pygame``` and ```moderngl``` must talk directly to the hardware's Direct Rendering Manager(DRM). By default, a standard user does not have permission to do so.
