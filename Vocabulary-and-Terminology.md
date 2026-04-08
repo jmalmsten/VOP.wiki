@@ -8,5 +8,5 @@ When possible. I should give each their own wiki page.
 - [[Smear]]
 - [[SSS]] - 
 - [[TimeSlice]]
-- [[XSheet]]
+- [[Exposuresheet]]
 - [[VOP]]
