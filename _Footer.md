@@ -1,3 +1,3 @@
 The Footer of the VOP Wiki
 
-https://jmalmsten.com
+Repo run by: https://jmalmsten.com

@@ -1,11 +1,5 @@
 [Home](Home.md)
 
-[Vocabulary and Terminology](Vocabulary-and-Terminology.md)
+[Vocabulary and Terminology](Vocabulary-and-Terminology)
 
 [Tutorials](Tutorials_main)
-
-[_Sidebar](_Sidebar.md)
-
-[_Footer](_Footer.md)
-
-[testlink](testpage.md)

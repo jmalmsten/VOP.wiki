@@ -2,11 +2,11 @@ Here's a rundown of terminology that I'll use throughout this project, both in c
 
 When possible. I should give each their own wiki page. 
 
-- [[Animation Desk Mode (ADM)]]
+- [[ADM]]
 - [[Frame]]
-- [[MultiDimensional Smear (MDS)]]
+- [[MDS)]]
 - [[Smear]]
-- [[Simple Smear System (SSS)]] - 
+- [[SSS]] - 
 - [[TimeSlice]]
 - [[XSheet]]
 - [[VOP]]
