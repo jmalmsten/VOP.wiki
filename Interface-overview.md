@@ -60,12 +60,13 @@ Here's the main work area. Taking it clockwise.
         - **Gain** - This is a simple gain applied to the image signal. It brings up the brightness, but also pulls up the noise. Use with caution. Usually the VOP is doing several seconds of exposure so the problem is too much light, not too little. But the control is here if you want it. 
         - **AWB R** & **AWB B**. These are used for whitebalance. There is no control for the green channel. To control the amount of green, move both the Red and Blue channels equal amounts. 
         - **Comp** - The images produced with the VOP are saved as TIFF files. With this control, you can control if you want it to be fully uncompressed, or if you want a lossless ZIP compression to get the file size a bit down.
-        - **Mode** - This is where you select wether the smears should be simple SSS smears that act like overpowered motion blur. Or if you want the added complexity of the MDS system.
-        - **Mono** - This checkbox enables a special mode of the VOP that takes out any color that is in the source artworks. Renders the smears in monochrome. The camera uses that for exposure and either just pass it off to the LIME system like that (getting rid of any whitebalance or other unwanted color issues). Or if you use a camera gel (CG) It first multiplies the CG color onto the image before going to the LIME system. 
+        - **Mono** - Dropdown menu enables a special mode of the VOP that takes out any color that is in the source artworks. Renders the smears in monochrome. The camera uses that for exposure and either just pass it off to the LIME system like that (getting rid of any whitebalance or other unwanted color issues). Or if you use a camera gel (CG) It first multiplies the CG color onto the image before going to the LIME system. 
 ## EXPOSURE SHEET
-On the bottom left, you have the Exposure Sheet. Any person trained for classical animation should understand the main idea here. Each row has a keyframe. Each column has a value that describes what the artwork should be doing. 
+On the Left side under the preview window, you have the Exposure Sheet. Any person trained for classical animation should understand the main idea here. Each row has a keyframe. Each column has a value that describes what the artwork should be doing. 
 
-The Exposure Sheet has two modes, both with amost the same main inputs. The modes are switched with the MDS/SSS mode switch on the bottom right of the GUI. 
+But before that, we need to set which mode we want to work with. 
+
+- **Mode** - This is where you select wether the smears should be simple SSS smears that act like overpowered motion blur. Or if you want the added complexity of the MDS system.
 
 Since the SSS Exposure Sheet has the simpler setup we'll start by going through those. First, the inputs that are common to both modes.
 
@@ -102,4 +103,7 @@ If you go and activate the MDS mode. You lose the **SD** and **PH** inputs, but 
 
     - **CG** - In MDS. There is no concept of Camera Gel changing during exposure. Because the Camera Gel is only applied after the exposure is done. 
 
-    - **+ ADD MDS MASTER KEY** - The add button will change name to this when MDS mode is active. 
+- **+ ADD MDS MASTER KEY** - The add button will change name to this when MDS mode is active. 
+
+## Cheat Sheet
+At the bottom of the VOP, there's a glossary trying to explain what each input does.
