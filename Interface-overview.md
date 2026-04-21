@@ -1,3 +1,5 @@
+This overview was last rewritten before v0.6.3 so probably is outdated. 
+
 # A brief overview of the GUI
 
 When successfully booted up. You should find the web bases GUI for the VOP at the adress `http://<PI_IP>:5000`.
