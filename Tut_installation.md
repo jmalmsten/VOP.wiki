@@ -1,14 +1,13 @@
-This tutorial is written for VOP v0.12.2
+This tutorial is written for VOP v0.12.2 and beyond.
 
 # Prerequisites
-Since a while back, the install process has been greatly simplified, whough it requires a few things to be done before getting the VOP onto the Raspberry Pi. 
+Since a while back, the install process has been greatly simplified, though it requires a few things to be done before getting the VOP onto the Raspberry Pi:
 
 - I have only tested this software on PiOS Lite. So get it installed first.
 - You need SSH access to the Pi that will run the VOP. Through network cable or wifi. 
 - Before proceeding. Connect your HDMI monitor to your Pi through HDMI1. You will probably need a microHDMI to HDMI adapter or cable.
 - This software is written with the Pi Camera HQ in mind. Connect it with the ribbon cable.
 - Point the camera to the HDMI-monitor.
-- Use some method to line up and focus the HDMI monitor to the camera lens. 
 
 If you need help with any steps. I can only say what works for me in my own setup. And I barely know that.
 
@@ -20,7 +19,7 @@ Once the above things are done. You should be able to go through with the instal
 ```Bash
 sudo apt install git -y
 ```
-While you can move things over from a local PC to the Pi. Things just work more easy with git installed.
+While you can move things manually over from a local PC to the Pi. Things just work more easy with git installed.
 
 2. Move to home
 ```Bash
@@ -49,7 +48,9 @@ The deployment script will now go ahead and install all the dependencies needed 
 
 5. After successfully running the deployment script and rebooting. You should now see an idle screensaver on the HDMI monitor's display. And it should also show the IP-address and port number for the Web GUI.
 
-6. Open the web GUI by intering the ip-address and port number into a web browser running on the same local network as the pi. You should now be ready to go on and use the VOP.
+6. Open the web GUI by entering the ip-address and port number into a web browser running on the same local network as the pi. You should now be ready to go on and use the VOP.
+
+7. Your first task should probably be to line up and focus the camera and lens. There's a utility for this in the Calibration page. Once all this is done. Have fun, and start smearing some art assets!
 
 # Updating
 To quickly update the VOP's codebase to the latest available. There's two scripts in the git root. 
