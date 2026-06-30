@@ -1,4 +1,4 @@
-This tutorial is written for VOP v0.12.2 and beyond.
+This tutorial is written for VOP v0.15 and beyond.
 
 # Prerequisites
 Since a while back, the install process has been greatly simplified, though it requires a few things to be done before getting the VOP onto the Raspberry Pi:
@@ -11,7 +11,42 @@ Since a while back, the install process has been greatly simplified, though it r
 
 If you need help with any steps. I can only say what works for me in my own setup. And I barely know that.
 
-# Installation
+# Predeployment script.
+If you have a look at the contents of the repo, you will find a script in the root called ```predeploy_vop.sh```. This is the script I use to set up my prototype rig before I put the USB SSD into the Pi and power it on. I provide it here as a convenience, but if you have the knowhow how to do things better, you probably should do this bit yourself. 
+
+Oh, and the predeployment script has only been tested with my USB SSD. I do not know if it will work for your SD card or something else. 
+
+The script does run through a few steps. And once it has checked a few things with you, the user, it will go ahead and flash the USB SSD that you have pointed it towards. 
+
+### CAUTION! 
+
+It is **VERY** important to note, that if you point this script at the wrong drive and tell it multiple times to run... **YOU WILL LOOSE DATA PERMANENTLY**.
+
+My own procedure is to 
+
+1. Run ```lsblk``` once to see what the drives I have are known as. 
+2. Pull out the USB SSD.
+3. Run ```lsblk``` again to see if the one I think it should be disappeared.
+4. Re-insert the USB SSD.
+5. Run ```lsblk``` a third time to see that the drive showed up where I think it would. 
+
+Only after that would I dare to run the predeploy script with the drive name I deduced. 
+
+### Running the predeploy script. 
+
+To run the predeploy_vop.sh script. Do the following: 
+
+1. ```cd``` into the folder where the script lives.
+2. trigger the script wiit ```./predeploy_vop.sh /dev/sdX``` where X is the letter you deduced from the procedure above.
+3. Answer your preferences. 
+4. enter in the path for the drive two more times to make sure you are certain. 
+5. wait until it's done. 
+
+When done. SSH into the  Pi and run the deploy_vop.sh as detailed below:
+
+
+
+# Installation/deployment
 Once the above things are done. You should be able to go through with the installation.
 
 1. Install git. 
