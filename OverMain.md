@@ -113,6 +113,79 @@ This is the big one. When you hit it, you tell the VOP that everything is set up
 
 This is a very destructive button. Remember. There are no undo's. If you mess up. You have to start ALL OVER AGAIN. This is a feature. Not a bug. :)
 
+## HARDWARE CONSTANTS
+
+![Screenshot of the Hardware Constants Section](graphics/gui/HardwareConstants.jpg 'Screenshot of the Hardware Constants  Section')
+
+This section has the constants that aren't animated during a job.
+
+### FOV
+Field of view of the camera. Increase this for more extreme perspectives. Decrease it to get closer to orthographic or telescope compression.
+
+Default is 45degrees.
+
+### Cam Res
+This is the Camera Resolution used during the job. 
+
+#### Full Sensor (4:3)
+These Resolutions use the full sensor area. No extra crop factor. 
+##### 2028x1520 - Binned (Default)
+Half res full sensor. For most situations. This will be well enough of pixels.Binned in camera for best image quality.
+##### 4056x3040 - Full
+Full resolution of the sensor. When reasonability is not an option.
+#### Vertical Crop (1.88:1)
+These crop a bit of the top and bottom to reach a more native widescreen capture.
+##### 2028x1080 - Binned
+Like the default option. But vertically cropped.
+##### 4056x2160 - Full
+Like the Full height full res option. This uses all of the pixels of the sensor while cropped to slightly wider than 16:9.
+#### Center Window (4:3)
+##### 1332x990 - Binned
+This mode is originally used for high speed filming... I don't know why you would want to use it on the VOP. Bugt the option is there for completeness.
+
+### FPS
+While the VOP mostly just works with individual frames. It can do some video exports. So you can use this to set the framerate of the video exports. Default is 24 fps for traditions sake.
+### Gain
+Simple video gain. You can use this to boost the pixel brightness in exchange for a raised noise floor. Default is 1.0 or no added gain. 
+
+### AWB R and AWB B
+These two inputs set the white balance of the camera using individual gains for the Red and Blue Channels. If you need to adjust them manually. There they are. To control amount of Green, you need to increase or decrease both Red and Blue. Green stays as a constant as the CMOS sensor has double of those sub pixels.
+
+### Comp
+You have the option here to either go fully uncompressed for the TIFF sequences. Or use lossless ZIP compression. Depending on the content recorded, the ZIP compression can be half as big as the uncompressed.
+
+### Sensor Color
+This is a toggle menu to select how the VOP should work with the color channels.
+#### Color
+This is a regular mode for full RGB sensor data. It's the default and works just as most any color camera you know.
+#### Mono
+This is almost an exploit to use when you know a frame only needs a single color tint. When selected for a job and EXECUTE SEQUENCE is started. The image is shown on the Projection Screen in monochrome black and white. The sensor photographs it like that. Then, in the VOP. Before it gets superimposed to any previous image (if present), the VOP multiplies the pixel data with the CG (Camera Gel) color of the frame. The upshot with this method is that you can get a single tinted exposure while lowering the visible noise as by showing it to the camera in black and white, the VOP can then disregard any deviance from pure monochrome for the input. 
+
+It should however be noted that when I use this. The channels do tend to clip quite fast. So I often go over the sequence a second time to do a highlight pass where I set all the CG fields to white and keep the Sensor Color set to Monochrome.
+
+### Rotation Order
+There are times when you want to rotate an axis before another axis. This input gives you the choice of which axis should rotate in which order. Default is XYZ. 
+
+### PAR (anamorphics)
+This input lets you use a non-square shape for the pixels to maximise the number of pixels used on the Projection Monitor. 
+
+For example. If you have a 16:9 monitor as the projection monitor. You can set this to 4:3. This will result in the image getting slightly squeezed into view horizontally. But when played back with the same Pixel Aspect Ratio, you get the full full HD  pixel resolution while the image is stretched to 21:9 or close to cinemascope. 
+
+When doing these calculations manually. It is best to concentrate on the aspect ratio of the screen that the camera can see. 
+
+The inputs are flexible. You can enter 4:3 or 1.33:1 and get basically the same image.
+
+Default is 1.0:1.0 for a regular square pixel behaviour.
+
+### Preview unsqueeze
+Use this checkbox toggle to see the PAR calculated and squeezed back to the full width or height instead of the distorted view. Default is off. 
+
+### Target AR
+If you want to use the above PAR settings. But you can't be bothered to do the maths yourself. You can put in the Target AR into these boxes and hit CALC PAR. The VOP will then look at the Target and look at the resolution of the projection screen, it will assume the projection screen uses square pixels. And that the whole screen is framed inside the cameras view. And then it will calculate the necessary PAR values to get to that Target AR.
+
+## EXPOSURE SHEET
+
+
 ---
 
 This page is not fully written yet.
