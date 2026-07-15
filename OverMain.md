@@ -2,12 +2,48 @@
 This overview of the GUI is written with the VOP0.16.10 in mind. This software is in active development and it means that things can and will change before the wiki is updated.
 ## Header
 ![Screenshot of the header](graphics/gui/header.jpg 'Screenshot of the header')
+### Version number
+The version currently installed.
+### Main
+This page-button shows the Main interface used for animating and exposing frames.
+### Calibrationn
+This page button switches the VOP's GUI over to the calibration page where tools for exposure, auto-white balance. Noise floor clamping and defective pixel fixes.
+### ADM
+This is not a page button, but instead a toggle that enables the Animation Desk Mode (ADM). This lets you take exposures and manually advance the playhead. It's intention is to enable the VOP to be used in setups that use animated elements between the projection screen and the camera. Cel, cutout, clay, puppets. Your project sets the limits.
 
-This bit has the version number of the installed VOP. The pages buttons, the ADM toggle and the ONLINE/OFFLINE indicator
+default is disabled.
+
+### ONLINE / OFFLINE
+This shows whether the GUI has contact with the VOP without you having to press a button and guess.
 
 ## Status
 ![Screenshot of the status section](graphics/gui/StatusSection.jpg 'Screenshot of the status section')
-This bit is where you see what the VOP is doing right now. It'll show status bars, estimations of the job and links to workprints
+This bit is where you see what the VOP is doing right now. 
+
+### Status Bar
+This is a live updated area that shows status of the VOP. Links to latest workprint when a job is done and estimated time and size for a job during a run. 
+
+### RENDER PRORES
+If juggling TIFF sequences is a bit of a faff, you can tell the VOP to generate a high quality Quicktime ProRes4444 video, at the camera resolution. It's not fully uncompressed. But it is compatible with all the major NLE's and Compositing softwares. The VOP uses ffmpeg for this and once the render is done. The browser should download it automagically. 
+
+### RENDER WORKPRINT
+If you need to manually trigger a workprint render, this button is here. It fires up ffmpeg, does a low quality h264 file and gives you a download link.
+
+### EXPORT JOB
+If you want to save a very nifty job to brag or for simple backup/preservation. Hit this button. It will make the browser download the current_job.json file as it is to your computer. It should hold all the information for the job. Importantly, this json file is purely a text file. None of the artworks loaded into the VOP gets saved in this procedure. You need to keep them backed up yourself outside of the VOP.
+
+### IMPORT JOB
+What good is exporting a job when you can't import them as well?
+
+Maybe you have an old job you want to re-run, check a friends exposure sheet or return to an ongoing 500 keyframe 2000 frame animation. I won't judge. But with the IMPORT JOB button you should be able to import the .json file into the VOP. It doesn't really care what the file is named. So you can rename it StupidMalmsten.json or something to know what it has inside it. When imported. It will be given the standard current_job.json so that the VOP knows what to do with it. 
+
+But remember. The VOP is under constant development so a job from long ago can probably be incompatible with the latest codebase. You probably need to wind the git back to the time when that job is compatible for the import to work.
+
+### PANIC / ABORT
+This is a big red button. It's the emergency stop of the VOP. If you started the exposure sequence of a 529 frame animation and at frame 3 you realize that you messed up a setting or input. You do not want to waste time and storage just waiting for a botched job to finish. Just hit the PANIC / ABORT button. Then nuke the cam mag to start over from scratch. 
+
+### NUKE JOB
+This deletes the current_job.json that the VOP uses to know what the job is. Use this button to start over. Remember. No undo's in the VOP. If you press this and confirm. You will lose work.It'll show status bars, estimations of the job and links to workprintsIt'll show status bars, estimations of the job and links to workprints
 
 ## Mags
 ![Screenshot of the Mags section](graphics/gui/mags.jpg 'Screenshot of the mags section')
@@ -184,8 +220,97 @@ Use this checkbox toggle to see the PAR calculated and squeezed back to the full
 If you want to use the above PAR settings. But you can't be bothered to do the maths yourself. You can put in the Target AR into these boxes and hit CALC PAR. The VOP will then look at the Target and look at the resolution of the projection screen, it will assume the projection screen uses square pixels. And that the whole screen is framed inside the cameras view. And then it will calculate the necessary PAR values to get to that Target AR.
 
 ## EXPOSURE SHEET
+![Screenshot of the Exposure Sheets Section](graphics/gui/ExpSheetMDS.jpg 'Screenshot of the Exposure Sheets Section')
+![Screenshot of the Exposure Sheets Section](graphics/gui/ExpSheetSSS.jpg 'Screenshot of the Exposure Sheets Section')
 
+Here we do the actual animation. Like with paper exposure sheets. This one has time going from top to bottom and the various keyframeable elements are columns.
 
----
+Depending on SMEAR MODE and visibility toggles. Columns can be hidden or shown.
 
-This page is not fully written yet.
+### SMEAR MODE
+Here you choose what mode you want the smears to follow. 
+
+#### Smear Enabled
+These modes enable smearing of the artwork during exposure.
+##### SSS
+Simple Smear System (SSS) is essentially an overclocked motion blur. Use this when you want to draw a motion curve that the artwork then is animated along. The motion blur can be overpowered in as much as its length can be longer than the distance between frames. 
+
+##### MDS
+MultiDimensional Smear (MDS) is my personal favourite and is the default you'll see when powering on the VOP.
+
+This lets you set an animation for the whole shot, but you also get to manipulate what the image will do during each frame and you are not forced to follow the curves positions and rotations to do so. You get a second couple of pairs of Position and Rotation inputs per keyframe to set where the artwork should be at the start and the end of a frame. The simplest application are extrusions. But with imagination, a lot of weird thins can be achieved.
+
+#### HDR / No Smear
+These are experimental modes designed to let you load higher than 8bpc images into the projection side and have them shown in various ways so that tonal detail survive a projection screen that is limited to 8bpc. 
+
+I have yet to get these to work however.
+
+##### DRE (Experimental)
+Dynamic Range Extender (DRE) tries to show the image with subframes gradually fading the image so that highlights are exposed for longer than shadows 
+
+##### HDR (EXPERIMENTAL)
+This uses more normal exposure stacking. Where the image is shown for a set number of times with tonal ranges separated. 
+
+### #
+This is the keyframe number. Not editable.
+
+### FR
+This is the Camera Frame number that this keyframe targets.
+
+### INT
+The Interpolation mode of the keyframe. To set timings between each interpolated inbetween frames. 
+
+### Smooth
+This tries to ease in and out of the positions without stopping on the way. This is the default
+
+### Linear
+The more rigid and simple linear animation mode. Where the image is moving the same distance between frames as all the other frames between keyframes. This produces a more robotic movement that resembles a lot of older animation styles.
+
+### C
+The Corner toggle. Enable this to make that keyframe a sharp corner. 
+### PM POS (X,Y,Z), BP1 POS (X,Y,Z), BP2 POS (X,Y,Z)
+The image's position in the virtual 3D Space. It holds three comma separated floats. Default is 0,0,-1. All three images use the same syntax
+
+How much a unit is for position is determined by the World Scale set up above.
+
+### PM ROT (P,R,Y), BP1 ROT (P,R,Y), BP2 ROT (P,R,Y)
+This sets the image's rotational values. You can use the Rotation Order menu above to change which of the three comma separated float axis is applied first. 
+
+The three values are floats. Meaning that one full rotation is 1.0. not 360. One and a half rotation is not 360*180=540 but instead it's 1.5 . This may seem strange at first. But it greatly simplifies maths for me as a user when dealing with multiple rotations.
+
+### PG
+Projection Gel (PG) is a virtual gel that you can set for a keyframe. The composite of the up to three images are multiplied together and then multiplied with the color values of the PG field. This can be set to change over time. Default is White (FFF) so that it's technically transparent and Disabled.
+
+### CG
+Camera Gel (CG) is a virtual gel that can be set up per keyframe. As the name implies. It takes the color you set there and multiplies it with the exposed image before sending the result to the LIME system.d
+
+### EXP
+Exposure (EXP) is the exposure time as seconds in floats. 1.0 is one second. 1.5 is one and a half second. 0.1 is 1/10 second. 
+
+The VOP usually uses long exposures and there's no set upper limit cap. But in my experience, Anything longer than 8 seconds and you start to have to deal with hot pixels. 
+
+The exposure time not only determines brightness of the image. But as the VOP uses a video screen for the projection, the smear's smoothness greatly depends on how many subframes can be exposed during the frame's exposure time. The math's gets cruel but simple. If you have a screen that the Pi can drive at 30 Hz. You get 30 sub-frames per second of exposure. A 60 Hz screen doubles that. Pair that up with how far the artwork may have to move during the exposure. So you have to learn to balance the Exposure Time with the pixel distance between sub-frames, and keep an eye out for color channels that can clip faster than your exposure time needs. And also the sensor ships eventual dead or hot pixels that get more visible the longer exposure you do and the aperture set on the lens and the Gain set in the constants and any optical filtration you do between the camera and projection screen. 
+
+This means that to get a smooth smear/extrusion, you can find yourself using 2 seconds for some shots, and 120 seconds for others. It's part of the art to optimise these values.
+
+### SD
+Smear Distance (SD) is a column only found in the SSS Smear Mode. This is a float that sets essentially the shutter angle of the virtual shutter in the VOP. It is scaled to be 0.0 for no smear distance, that results in no smear but a full exposure. 0.5 is the equivalent of a standard 180 degree shutter. And 1.0 is 360 degree shutter. And you can drive this above 1.0 to have the smear go beyond that frames movement to simulate light trails. 
+
+It's important here to note that this only sets the frames smear distance. This is not a shutter in the traditional cinematography sense. It doesn't change the brightness of the frame. If you want a brighter frame. Use the EXP input. 
+
+Ok. Technically it can change the brightness a bit as a long smear can make it so that the image isn't exposing the same pixels all the time during a frame exposure. But in general. To change brightness you need to use the EXP and Gain inputs.
+
+This is animateable so you can have the distance expand and contract over time. 
+
+### PH
+Phase (PH) is a column only found in the SSS. This sets where on the frame's smear it should be doing the inbetweens for the subframes. It is a float and works like follows. 0.0 means the smear starts at the start of the frame and extends forward in time. 0.5 extends the smear equally forwards and backwards in time and 1.0 only extends backwards.
+
+The use of this input may seem strange but it comes in really handy when doing a logo that has a trailing glow for example. You can do a first pass with the smear trail. Set the PH to 1.0 so that the smear extends backwards in time 5 frames by setting the Smear Distance (SD) to 5.0. And when that first pass is done. You leave the PH value as it is at 1.0 and set the SD value to 0.0 and running the same job as a second pass. This will superimpose the sharp logo in front of the smear as it flows through space. 
+
+This is animateable so you can have things moving through the smear over time.
+
+### X
+With the X you can delete the keyframe. Remember. The VOP has no undo's. So be very sure you want it deleted before you hit that button.
+
+### + ADD SSS KEYFRAME / + ADD MDS KEYFRAME
+This button appends keyframes to the list. 
