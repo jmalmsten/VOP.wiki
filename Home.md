@@ -7,3 +7,6 @@ If you are curious. Here's a couple of pages that you can start with.
 - What is [LIME](LIME)?
 - How do I use it? - [Tutorials](Tutorials_main)
 - [Philosophy around Branches and Releases](Philosophy-around-Branches-and-Releases)
+- [What screens can be used?](ProjectionScreens)
+- [Film cameras](FilmCameras)
+- [Contributing](Contributing)
