@@ -13,3 +13,5 @@ It's a double standard. And I stand by it. LLM's have been a stepping stone, it'
 
 ## Monetary contributions
 You want to give me enough money to quit my day-job so I can do this thing full time? I'm game.
+
+That is however a pipedream if there ever was one. 
