@@ -1,1 +1,0 @@
-When the VOP is drawing the image to the Monitor. It does so in individual Time-Slices. During long exposure, the camera will see all those slices and build its exposure with them. making a smear

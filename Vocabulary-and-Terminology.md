@@ -7,6 +7,5 @@ When possible. I should give each their own wiki page.
 - [[MDS)]]
 - [[Smear]]
 - [[SSS]] - 
-- [[TimeSlice]]
 - [[Exposuresheet]]
 - [[VOP]]
