@@ -88,7 +88,7 @@ This buttons tells the VOP to scale the mags 3D world so that at the distance se
 Same as FIT FOV, only with this, it fills the cameras view at the same position and rotation.
 
 ## Preview Area
-![Screenshot of the Preview Area](graphics/gui/previewArea.jpg' 'Screenshot of the Preview Area')
+![Screenshot of the Preview Area](graphics/gui/previewArea.jpg 'Screenshot of the Preview Area')
 
 This is where you see images and try to judge placement and exposure.
 
