@@ -5,7 +5,8 @@ Here's a list of tutorials for how to use the VOP. They all assume that you have
 ### Getting it up and running
 - [How I install and set up my VOP](Tut_installation)
     - **OPTIONAL:** [How I got the HDMI to do show its full dynamic range](Tut_ForceFullDR)
-- [Overview of the webGUI](OverMain.md)
+- [Overview of the webGUI](Tut_OverMain)
+- [Keyboard Shortcuts](Tut_KBShortCuts)
 - [Useful Commands](UsefulCommands)
 
 ### SSS
