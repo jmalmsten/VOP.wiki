@@ -18,3 +18,9 @@ What can become an issue in practical terms however is the buildup of exposure o
 A single 6 second exposure may be perfectly fine to do. But if you do 5 exposures of 5 seconds each. You have now effectively exposed it to 25 seconds of light. And if your blacks in the exposures aren't clean. You will be seeing buildup of the noise floor to match. 
 
 To mitigate this somewhat. Especially for users like myself who can't afford a good 16 inch OLED screen with high resolution. Is to just cheat the black levels a bit. By using the noise crusher on the calibration page. 
+
+## LIME is strictly additive
+
+In keeping with this project's philosophy of needless realism. The LIME system is strictly additive. This means that with each exposure you can only make pixels brighter. You cannot directly make them darker. 
+
+You can, however, get around that "limitation" by using the [**LAB / INVERT**](LABINVERT) button to make the latent images color inverted. That way, when you add more light to it and do another invert procedure. You have inverted the new bright values so they become dark. 

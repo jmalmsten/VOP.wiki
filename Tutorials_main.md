@@ -6,7 +6,8 @@ Here's a list of tutorials for how to use the VOP. They all assume that you have
 - [How I install and set up my VOP](Tut_installation)
     - **OPTIONAL:** [How I got the HDMI to do show its full dynamic range](Tut_ForceFullDR)
 - [Setting up and calibrating](Tut_SetupCalib)
-- [Overview of the webGUI](Tut_OverMain)
+- [Overview of the webGUI's Main page](Tut_OverMain)
+- [Overview of the webGUI's Calibration page](Tut_OverCalibration)
 - [Keyboard Shortcuts](Tut_KBShortCuts)
 - [Useful Commands](UsefulCommands)
 
