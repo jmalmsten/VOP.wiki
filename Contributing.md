@@ -4,14 +4,11 @@ There are ways to contribute
 ## ISSUES TRACKER
 If you have ideas for features or if you find bugs. Or want to discuss what can be done to enable fun things that the VOP can do. Open an issue in the Issues tracker. I will be looking through them as often as I am able to. 
 
-## Code Contributions and my double standard on LLMs
-This project right now is helmed by me and whatever LLM I am using at the moment. I am trying to learn Python myself and all the things to be able to cut out LLM's from my coding. 
+## Code Contributions and ended double standard on LLMs
+This project right now is helmed by me. I am using this project to learn Python myself and since 2026-07-23, **I will not be using LLMs to do coding for me here**. 
 
-That being said. If you are a fellow vibe-coder and you only use LLM's when coding... I may be hesitant to hand over any keys to the project. This project probably only needs one vibe-coder and that's me. If I wanted someone to prompt an AI to do something in my codebase. I will ask the LLM myself. I want any coder that joins this project to be a human and be much more knowledgeable than me when it comes to coding. 
+If you know how to actually code yourself in the languages used in this repo, and you want to contribute and you have solutions for problems the repo can have? Please feel free to reach out!
 
-It's a double standard. And I stand by it. LLM's have been a stepping stone, it's a very useful one when done "right". I don't want to stand on it forever.
+If you are a vibe-coder. Please do reconsider. I am not interested. And please see the change in TOS regarding it: [CODEBERG'S STANCE ON LLM'S](https://blog.codeberg.org/protecting-our-floss-commons-from-llms.html). I am scrambling enough to comply.
 
-## Monetary contributions
-You want to give me enough money to quit my day-job so I can do this thing full time? I'm game.
-
-That is however a pipedream if there ever was one. 
+This project used to be done with LLM help through Gemini and Claude. It is no longer so. 
