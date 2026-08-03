@@ -22,3 +22,6 @@ Here's a list of tutorials for how to use the VOP. They all assume that you have
 - The spinning Pseudo 3D blueprint
 - 2001 styled Stargate
 - Doctor Who Intro
+
+### SMEAR MODE AGNOSTIC TUTORIALS
+- [Holdout Matte for a TV screen replacement](Tut_HoldoutMattes)
