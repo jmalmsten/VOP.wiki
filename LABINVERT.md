@@ -3,4 +3,4 @@ Since the VOP's LIME compositing system is a strictly additive operation. By tha
 
 Enter, the **LAB / INVERT** button. By pressing it. You send the content of the camera mag "to the lab" so to speak. And what you get back is the inverted color version of those images. When you do this, you now are in the position where black is white. Where you can use brightness to burn in darkness into the latent images. And once done, you hit the same **LAB / INVERT** button again to send it back to the lab so that you get the original colors back but now the added bright pixels have turned dark. 
 
-For a hands on example of how to use this in a real shot, see the tutorial for [Holdout Mattes](tut_HoldoutMattes). 
+For a hands on example of how to use this in a real shot, see the tutorial for [Holdout Mattes](Tut_HoldoutMattes). 
