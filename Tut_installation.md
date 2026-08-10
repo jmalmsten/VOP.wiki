@@ -3,7 +3,8 @@ This tutorial is written for VOP v0.15 and beyond.
 # Prerequisites
 Since a while back, the install process has been greatly simplified, though it requires a few things to be done before getting the VOP onto the Raspberry Pi:
 
-- I have only tested this software on PiOS Lite. So get it installed first.
+> I have only tested this software on PiOS Lite. So get it installed first.
+
 - You need SSH access to the Pi that will run the VOP. Through network cable or wifi. 
 - Before proceeding. Connect your HDMI monitor to your Pi through HDMI1. You will probably need a microHDMI to HDMI adapter or cable.
 - This software is written with the Pi Camera HQ in mind. Connect it with the ribbon cable.
