@@ -2,7 +2,7 @@ This page is written with VOP v0.16 in mind
 
 # Setup and Calibration
 
-When the whole VOP is installed and you have navigated to the webGUI you can finally start positioning and setting up lens, camera, and projection screen to make the best composites that the VOP can muster. 
+When the whole VOP is installed (see the [installation](Tut_installation) tutorial) and you have navigated to the webGUI you can finally start positioning and setting up lens, camera, and projection screen to make the best composites that the VOP can muster. 
 
 ## Physical setup
 If you haven't already. Make sure that the camera is pointing about as squarely towards the HDMI Projection Screen. At first, the distance between screen and camera can be kind of a guess. But do that guess and we'll refine it later.
