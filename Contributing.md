@@ -9,6 +9,6 @@ This project right now is helmed by me. I am using this project to learn Python 
 
 If you know how to actually code yourself in the languages used in this repo, and you want to contribute and you have solutions for problems the repo can have? Please feel free to reach out!
 
-If you are a vibe-coder. Please do reconsider. I am not interested. And please see the change in TOS regarding it: [CODEBERG'S STANCE ON LLM'S](https://blog.codeberg.org/protecting-our-floss-commons-from-llms.html). I am scrambling enough to comply.
+If you are a vibe-coder. Please do reconsider. I am not interested. If I wanted new code written by LLM agents. I can ask them myself.
 
-This project used to be done with LLM help through Gemini and Claude. It is no longer so. 
+This project used to be done with LLM help through Gemini and Claude. It is no longer so. And there is no plan to return to that state.

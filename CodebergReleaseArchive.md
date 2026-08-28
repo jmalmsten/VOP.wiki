@@ -224,7 +224,7 @@ In order to control which axis rotates before which other axis, I added a dropdo
 ### Anamorphic / Non-square Pixel Aspect Ratio (PAR)
 Added the ability to use non-square pixel aspect ratio. This is to maximize the resolution for aspect ratios that are not the same as the HDMI monitor.
 #### How to use:
-See wiki at [https://codeberg.org/jmalmsten-com/VOP/wiki/PAR-Anamorphic](https://codeberg.org/jmalmsten-com/VOP/wiki/PAR-Anamorphic)
+See wiki at [https://github.com/jmalmsten/VOP/wiki/PAR-Anamorphic](https://github.com/jmalmsten/VOP/wiki/PAR-Anamorphic)
 
 There's also a ramble about it on the blog: [https://www.jmalmsten.com/post/vop-anamorphics](https://www.jmalmsten.com/post/vop-anamorphics)
 ### Comp View button (issue #175)

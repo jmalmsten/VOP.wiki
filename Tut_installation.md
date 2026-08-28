@@ -64,7 +64,7 @@ cd ~
 
 2. clone the repo. 
 ```Bash
-git clone https://codeberg.org/jmalmsten-com/VOP.git
+git clone https://github.com/jmalmsten/VOP.git
 ```
 This will set up a folder in ~/VOP where all the VOPs software will live
 
