@@ -38,7 +38,7 @@ Only after that would I dare to run the predeploy script with the drive name I d
 To run the predeploy_vop.sh script. Do the following: 
 
 1. ```cd``` into the folder where the script lives.
-2. trigger the script wiit ```./predeploy_vop.sh /dev/sdX``` where X is the letter you deduced from the procedure above.
+2. trigger the script with ```./predeploy_vop.sh /dev/sdX``` where X is the letter you deduced from the procedure above.
 3. Answer your preferences. 
 4. enter in the path for the drive two more times to make sure you are certain. 
 5. wait until it's done. 
