@@ -16,3 +16,13 @@ These are basically Beta versions. All seems well, and I want to have a easily f
 
 ## Stable Release
 These don't only look like they work. But they also have survived my full redeployment routine. Meaning, I flash the Pi's boot drive to stock Raspberry Pi OS Lite and do a full from scratch installation of the VOP. This is the only version I would say is close to actually stable for use in a production. But I am so far only one person doing everything, so edge cases may remain and I want to know about them. So if you find anything. Tell me through the issue tracker! 
+
+# Versioning
+
+If you have been following this project since the Codeberg days. You will have noticed that as I moved to GitHub I also moved from regular semantic versioning (Major.Minor.Patch) to a kind of Calendar versioning system (Year.Release.Patch). 
+
+- **YEAR** - is written in two digits. So 2026 becomes 26. 
+- **RELEASE** - is however many releases there have been that year. Starting with 1. 
+- **PATCH** - is when I need to push a minor fix out without doing the whole release thing. 
+
+Combined with the whole Stable/Prerelease thing, The version is basically v26.1.0. Meaning year 2026. Release nr 1. Patch nr 0.
