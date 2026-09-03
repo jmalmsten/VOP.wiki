@@ -22,7 +22,7 @@ These don't only look like they work. But they also have survived my full redepl
 If you have been following this project since the Codeberg days. You will have noticed that as I moved to GitHub I also moved from regular semantic versioning (Major.Minor.Patch) to a kind of Calendar versioning system (Year.Release.Patch). 
 
 - **YEAR** - is written in two digits. So 2026 becomes 26. 
-- **RELEASE** - is however many releases there have been that year. Starting with 1. 
-- **PATCH** - is when I need to push a minor fix out without doing the whole release thing. 
+- **RELEASE** - is however many releases there have been that year. Starting with 1. A release is usually when I have built up enough changes to warrant a full redeploy test.
+- **PATCH** - is when I need to push a minor fix out without doing the whole release thing. In practice. It's when I merge do a merge from nightly to main without doing the whole redeploy test. 
 
 Combined with the whole Stable/Prerelease thing, The version is basically v26.1.0. Meaning year 2026. Release nr 1. Patch nr 0.
